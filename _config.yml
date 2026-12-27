@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zhiwei Yu"
-description              : "PhD candidate, College of Economics and Management"
+description          : "Senior Analyst, CCID Consulting"
 repository               : "Yu.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zhiwei Yu"
   avatar           : "images/Zhiwei Yu.jpg"
-  bio              : "China Agriculture University"
+  bio              : "Senior Analyst, CCID Consulting"
   location         : "Beijing, China"
   employer         :
   pubmed           : 

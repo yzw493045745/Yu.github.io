@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zhiwei Yu"
   avatar           : "images/Zhiwei Yu.jpg"
-  bio              : "Senior Analyst, CCID Consulting"
+  bio:
   location         : "Beijing, China"
   employer         :
   pubmed           : 

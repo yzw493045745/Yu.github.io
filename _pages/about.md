@@ -10,8 +10,7 @@ redirect_from:
 
 Welcome to my personal website!
 
-I am a PhD from the College of Economics and Management in [China Agriculture University](https://www.cau.edu.cn/). My PhD project is funded by [Sino-Dutch Agriculture Green Development Program](https://www.wur.nl/en/education-programmes/phd-programme/agd-phd-program.htm). In the project, I am supervised by Prof. Dr. [Wei Si](http://cem.cau.edu.cn/art/2020/3/24/art_34695_133.html) and Prof. Dr. [Weifeng Zhang](http://faculty.cau.edu.cn/zwf/) from China Agriculture University, as well as Prof. Dr.[Nico Heerink](https://www.wur.nl/nl/personen/nico-heerink.htm), and Dr. [Fan Li](https://www.wur.nl/en/persons/fan-li.htm) from [Wageningen University & Research](https://www.wur.nl/). 
-With over 7+ years of experience as a researcher and economist, I specialize in policy evaluation and environmental impact assessment. My expertise lies in applying quantitative modeling approaches to explore mitigation pathways for sustainable food systems. Dissertation on exploring the policy design to address environmental issues through technology and institutional innovation based on the insight from straw-burning management in China. 
+I am a Senior Analyst at CCID Consulting, China Center for Information Industry Development (CCID), in Beijing. I hold a PhD in Agricultural Economics and Management from China Agricultural University, with joint training at Wageningen University & Research. My research focuses on innovation management, regional economics, policy evaluation, and causal inference.
 
 
 You can reach me at zhiwei.yu.yzw@outlook.com 📧.
@@ -19,17 +18,23 @@ You can reach me at zhiwei.yu.yzw@outlook.com 📧.
 
 
 # 🎀 Research Interests
-- Institution and technology innovation analysis🍽️🐾💧🌎
-- Policy evaluation 💻
+- Innovation management, regional economics, policy evaluation, and causal inference
 
 # 📖 Education
-- *2019.09 - 2025.07*: PhD of Economics in Agricultural Environment and Management, [China Agriculture University](https://www.cau.edu.cn/) (supervised by Prof. Dr.[Wei Si](http://cem.cau.edu.cn/art/2020/3/24/art_34695_133.html) and Prof. Dr. [Weifeng Zhang](http://faculty.cau.edu.cn/zwf/)), Beijing, China.
+- *2019.09 - 2025.07*: PhD of Economics in Agricultural Economics and Management, [China Agriculture University](https://www.cau.edu.cn/) (supervised by Prof. Dr.[Wei Si](http://cem.cau.edu.cn/art/2020/3/24/art_34695_133.html) and Prof. Dr. [Weifeng Zhang](http://faculty.cau.edu.cn/zwf/)), Beijing, China.
 - *2021.4 - 2023.05*: Visiting PhD Student in Development Economics Group, [Wageningen University & Research](https://www.wur.nl) (supervised by Prof. Dr.[Nico Heerink](https://www.wur.nl/nl/personen/nico-heerink.htm), and Dr. [Fan Li](https://www.wur.nl/en/persons/fan-li.htm)), Wageningen, Netherlands.
-- *2017.09 - 2019.06*: Master of  Economics in Agricultural Environment and Management, [China Agricultural University](https://en.cau.edu.cn/) (supervised by Prof. Dr.[Wei Si](http://cem.cau.edu.cn/art/2020/3/24/art_34695_133.html)), Beijing, China.
-- *2012.09 - 2016.06*: Bachelor of Economics in Agricultural Environment and Management, [China Agricultural University](https://en.cau.edu.cn/), Beijing, China.
+- *2017.09 - 2019.06*: Master of  Economics in Agricultural Economics and Management, [China Agricultural University](https://en.cau.edu.cn/) (supervised by Prof. Dr.[Wei Si](http://cem.cau.edu.cn/art/2020/3/24/art_34695_133.html)), Beijing, China.
+- *2012.09 - 2016.06*: Bachelor of Economics in Agricultural Economics and Management, [China Agricultural University](https://en.cau.edu.cn/), Beijing, China.
   
-# 🔥 Woring Experience
-- *07/2025-now*：Senior Analyst, CCID Consulting, China Center for Information Industry Development (CCID), Beijing, China
+# 🔥 Working Experience
+- *09/2025-present*：Senior Analyst, CCID Consulting, China Center for Information Industry Development (CCID), Beijing, China
+- *2016.07 - 2017.07*: Volunteer teacher, Zhenkang County No. 1 Middle School, Yunnan, China.
+
+# Research Projects
+- High-quality development of Rudong Economic Development Zone — core team member; six-year budget: RMB 48 million; 2025.04–present.
+- Feasibility study for Huainan Advanced Manufacturing Industrial Park — project manager; budget: RMB 500,000; 2026.08–2026.11.
+- 15th Five-Year Plan for Huangshi Economic Development Zone — core team member; budget: RMB 1.2 million; 2025.04–2026.04.
+- Plan for integrating technological and industrial innovation in Xiangjiang New Area — team member; budget: RMB 500,000; 2025.06–2026.06.
 
 # 📝 Publications 
 -	Yu, Z., Li, F.*, Si, W., Zhang, W., 2025. [From agri-waste to sustainable use: A case study of straw management reform in Northeast China](https://doi.org/10.1002/sd.3315), Sustainable Development. 33(2), 3818-3830. (IF= 8.0 in 2024)
@@ -37,7 +42,7 @@ You can reach me at zhiwei.yu.yzw@outlook.com 📧.
 - Cheng, P., Yu, Z., Li, J*., Cheng, G., 2021. Research on farmers’ cognition, external environment, and green production behavior—based on the survey data of Xinjiang (in Chinese). Journal of Arid Land Resources and Environment. 35, 29-35
 
 # 📜 R&R
--Yu, Z., Li, J.*, Zhang W., Jiang, J., How public policies influence conservation-agriculture technology  innovation: A case study from Northeast China. Land Use Policy. R&R
+-Yu, Z., Li, J.*, Zhang W., Jiang, J., How public policies influence conservation-agriculture technology  innovation: A case study from Northeast China. Journal of Rural Studies. Under review (first revision).
 
 
 # 🔍 Work in Progress
@@ -56,12 +61,16 @@ You can reach me at zhiwei.yu.yzw@outlook.com 📧.
 -	The institution competition: Consumer cooperatives and investor-owned firms. Oral presentation delivered at the 65th Australasian Agricultural & Resource Economics Society (AARES), Sydney, Australia, 02/2021 (First and presenting author).
 -	The institution competition: Consumer cooperatives and investor-owned firms. Oral presentation delivered at the 2020 CAER-IFPRI Annual Conference, Chongqing, China, 10/2020 (First and presenting author).
 
+# Media Articles
+- On integrating Rudong Economic Development Zone (High-tech Zone) into regional innovation systems. China High-Tech Zone, 2026.
+- Key measures and pathways for cultivating future industries in national-level development zones. Xinhua, 2026.
+
 # 🏆 Grants
-- *2023.06*: Travel Grant from the CAU Travel Fund to participate in the XVII EAAE Congress (1700 €).
-- *2020.12*: [Visiting Reaseacher Schorlarship](https://www.csc.edu.cn/) from China Scholarship Council (CSC) (32,400 €).
+- China Scholarship Council Innovative Talent International Cooperation Training Program — EUR 32,400.
+- China Agricultural University Doctoral International Conference Award — RMB 11,900.
 
 
 # 💻 Skills
-- **Programming**: Causal Inference, Cost-benefit Analysis
-- **Software**: Stata, Arcgis, R, , and Microsoft Office.
-- **Languages**: Native to Mandarin Chinese. Strong reading, writing, and speaking competencies in English. 
+- **Methods**: Causal inference and cost-benefit analysis.
+- **Software**: Stata and ArcGIS (proficient); R (intermediate); EViews (basic); Microsoft Office.
+- **Languages**: Mandarin Chinese (native); English (IELTS 6.5, 2018).
